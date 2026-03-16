@@ -3,9 +3,7 @@ import random
 import string
 
 #ATRIBUINDO AS VÁRIAVEIS LETRAS, NÚMEROS E CARACTERES ESPECIAIS
-letras = string.ascii_letters
-numeros = string.digits
-especiais = string.punctuation
+letras, numeros, especiais = string.ascii_letters, string.digits, string.punctuation 
 
 #CONCATENANDO TODAS AS VARIÁVEIS
 todos_caracteres = letras + numeros + especiais
