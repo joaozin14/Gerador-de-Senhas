@@ -12,7 +12,7 @@ print(f"Ao todo são {len(todos_caracteres)} caracteres\n")
 
 #FUNÇÃO QUE PEDE PARA O USUÁRIO DIZER O TAMANHO QUE A SENHA DEVE TER
 def tamanho_senha():
-    tamanho_senha = int(input("Digite a quantidade de caracteres que você quer que tenha sua senha: "))
+    tamanho_senha = int(input("Digite a quantidade de caracteres que deseja ter em sua senha: "))
     return tamanho_senha
 
 #GERANDO A NOVA SENHA ALEATÓRIA
