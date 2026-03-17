@@ -2,11 +2,8 @@
 import random
 import string
 
-#ATRIBUINDO AS VÁRIAVEIS LETRAS, NÚMEROS E CARACTERES ESPECIAIS
-letras, numeros, especiais = string.ascii_letters, string.digits, string.punctuation 
-
-#CONCATENANDO TODAS AS VARIÁVEIS
-todos_caracteres = letras + numeros + especiais
+#ATRIBUINDO A VÁRIAVEL AS LETRAS, NÚMEROS E CARACTERES ESPECIAIS
+todos_caracteres = string.ascii_letters + string.digits + string.punctuation 
 print(f"{todos_caracteres}")
 print(f"Ao todo são {len(todos_caracteres)} caracteres\n")
 
